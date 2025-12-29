@@ -1,0 +1,5 @@
+{
+  "name": "Employee Schedule Manager",
+  "description": "A comprehensive yearly schedule and attendance management system with Arabic support, featuring an interactive grid, status tracking, and employee database.",
+  "requestFramePermissions": []
+}
